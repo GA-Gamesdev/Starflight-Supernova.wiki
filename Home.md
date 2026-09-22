@@ -1,1 +1,1 @@
-Welcome to the Starflight-Supernova wiki!
+welcome to Starflight Supernova Docs
