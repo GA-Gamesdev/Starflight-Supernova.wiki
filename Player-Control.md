@@ -33,4 +33,14 @@ disables an input
 sets an input to a different keybinding
 
 
+###### inputs
 
+
+
+|**input name**|**default bindng**|
+|-|-|
+|right|"ArrowRight"|
+|left|"ArrowLeft"|
+|jump|space (" ")|
+|up|"ArrowUp"|
+|down|"ArrowDown"|
