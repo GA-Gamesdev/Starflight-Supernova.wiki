@@ -36,4 +36,8 @@ This is what level you started on, if you switched levels using ‘goTo()’ it 
 
 ###### all inputs in editor while typing will be accepted as valid by the engine and move objects or trigger actions in your project
 
+R + S  opens the save panel
+R + M  resets game
+
+
 
